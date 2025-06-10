@@ -10,7 +10,7 @@ Proyecto web para una librería que permite mostrar información básica sobre l
 - Java EE
 - Servlets
 - JSP (JavaServer Pages)
-- MySQL (Base de datos)
+- [MySQL](https://dev.mysql.com/downloads/workbench/)
 - [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/kepler/sr2/eclipse-ide-java-ee-developers)
 
 ## Estructura del proyecto
