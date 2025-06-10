@@ -1,1 +1,1 @@
-eclipse
+Eclipse es un Entorno de Desarrollo Integrado (IDE) de código abierto, ampliamente utilizado para el desarrollo de software, especialmente en lenguajes como Java, C/C++, y otros. Se destaca por su extensibilidad a través de plugins y su capacidad para soportar una amplia variedad de lenguajes y herramientas de desarrollo. 
