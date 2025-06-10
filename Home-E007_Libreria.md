@@ -11,7 +11,7 @@ Proyecto web para una librería que permite mostrar información básica sobre l
 - Servlets
 - JSP (JavaServer Pages)
 - MySQL (Base de datos)
-- [Eclipse IDE] (https://www.eclipse.org/downloads/packages/release/kepler/sr2/eclipse-ide-java-ee-developers) Eclipse IDE (entorno de desarrollo) 
+- [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/kepler/sr2/eclipse-ide-java-ee-developers) Eclipse IDE (entorno de desarrollo) 
 
 ## Estructura del proyecto
 
