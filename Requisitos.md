@@ -1,0 +1,3 @@
+- Servidor compatible con Java EE (por ejemplo Apache Tomcat)
+- Base de datos MySQL con la tabla `libros` creada y poblada
+- [Eclipse IDE] Eclipse IDE para desarrollo y despliegue
