@@ -22,7 +22,7 @@ Proyecto web para una librería que permite mostrar información básica sobre l
 
 - Servidor compatible con Java EE (por ejemplo Apache Tomcat)
 - Base de datos MySQL con la tabla `libros` creada y poblada
-- Eclipse IDE para desarrollo y despliegue
+- [Eclipse IDE] Eclipse IDE para desarrollo y despliegue
 
 ## Instalación y ejecución
 
