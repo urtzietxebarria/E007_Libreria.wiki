@@ -1,0 +1,2 @@
+- Pestaña **Home**: Consulta a la base de datos MySQL para mostrar información detallada de los libros.
+- Pestaña **Gestión**: Permite modificar los valores del libro seleccionado en la tabla que se encuentra en la pestaña Home.
