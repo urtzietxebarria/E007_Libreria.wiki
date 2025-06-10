@@ -1,5 +1,3 @@
-# E007_Libreria
-
 ## Descripción
 
 Proyecto web para una librería que permite mostrar información básica sobre los libros en stock. La aplicación cuenta con 2 pestañas principales:
