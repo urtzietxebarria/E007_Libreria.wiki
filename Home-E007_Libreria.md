@@ -32,13 +32,7 @@ Proyecto web para una librería que permite mostrar información básica sobre l
 4. Desplegar el proyecto en un servidor local (Tomcat u otro compatible).
 5. Abrir el navegador y acceder a la aplicación web.
 
-## Autor
 
-Urtzi Etxebarria Arranz
-
----
-
-¡Gracias por revisar el proyecto!  
 
 
 
