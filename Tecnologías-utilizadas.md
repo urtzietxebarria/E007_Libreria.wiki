@@ -1,0 +1,5 @@
+- Java EE
+- Servlets
+- JSP (JavaServer Pages)
+- [MySQL](https://dev.mysql.com/downloads/workbench/)
+- [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/kepler/sr2/eclipse-ide-java-ee-developers)
